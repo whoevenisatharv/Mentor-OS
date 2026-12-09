@@ -1,0 +1,40 @@
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/coverage/
+apps/desktop/src-tauri/target/
+*.tsbuildinfo
+npm-debug.log*
+
+# Python environments and generated files
+.venv/
+venv/
+__pycache__/
+*.egg-info/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Rust and frontend build output
+**/target/
+**/debug/
+apps/target-lifecycle/CACHEDIR.TAG
+/apps/target-lifecycle/
+/apps/desktop/src-tauri/gen/schemas/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+
+# Local databases and generated Notion import data
+*.sqlite*
+*.db
+/backend/staging/
+/MentorOS_import_output/
+/mentoros_full_export_inspection.md
+/docs/audit/
+/mentoros_audit_pack/
+/MentorOS_Desktop_Blueprint_Pack_v1_1/
+
